@@ -1,4 +1,4 @@
-<?php
+6<?php
 /**
  *
  * 音乐搜索器 - 模版文件
@@ -90,7 +90,7 @@ if (!defined('MC_CORE')) {
                             <?php if ($key === 'migu') echo '<br />'; ?>
                         <?php } ?>
                         </div>
-                        <button id="j-submit" type="button" class="am-btn am-btn-primary am-btn-lg am-btn-block am-radius" data-am-loading="{spinner: 'cog', loadingText: '正在搜索相关音乐...', resetText: 'Get &#x221A;'}">Get &#x221A;</button>
+                        <button id="j-submit" type="submit" class="am-btn am-btn-primary am-btn-lg am-btn-block am-radius" data-am-loading="{spinner: 'cog', loadingText: '正在搜索相关音乐...', resetText: 'Get &#x221A;'}">Get &#x221A;</button>
                     </div>
                 </form>
                 <form id="j-main" class="am-form am-u-md-12 am-u-sm-centered music-main">
